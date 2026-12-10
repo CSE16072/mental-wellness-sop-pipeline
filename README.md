@@ -100,6 +100,7 @@ The test suite currently contains 9 passing tests.
 - `knowledge_base/source_register.md` — authoritative source register.
 - `ai_interaction_log/` — AI usage disclosure and available conversation records.
 - `knowledge_base/risk_assessment_rubric.md` — risk assessment rubric.
+- `docs/cli_and_workflow.md` — CLI commands, agent workflow, provider architecture, and safety controls.
 
 ## Safety and Limitations
 
